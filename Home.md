@@ -1,0 +1,1 @@
+springcloud+reids+rocketMq集群+分布式shhiro+keepalived集群+quartz集群等集成
